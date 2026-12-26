@@ -20,6 +20,11 @@ public class Main {
         System.out.println("Total: " + total);
         System.out.println("Percentage: " + percentage);
 
+        if (a >= 35 && b >= 35 && c >= 35) {
+    System.out.println("Result: PASS");
+} else {
+    System.out.println("Result: FAIL");
+}
         sc.close();
     }
 }
