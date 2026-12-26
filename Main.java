@@ -14,6 +14,14 @@ public class Main {
         System.out.print("Enter Maths marks: ");
         int c = sc.nextInt();
 
+        if (a < 0 || a > 100 ||
+    b < 0 || b > 100 ||
+    c < 0 || c > 100) {
+
+    System.out.println("Invalid marks!");
+    sc.close();
+    return;
+} 
         int total = a + b + c;
         double percentage = total / 3.0;
 
