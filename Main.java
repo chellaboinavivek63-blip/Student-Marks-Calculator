@@ -25,6 +25,19 @@ public class Main {
 } else {
     System.out.println("Result: FAIL");
 }
+        if (a < 35 || b < 35 || c < 35) {
+    System.out.println("Grade: F");
+} else if (percentage >= 90) {
+    System.out.println("Grade: A+");
+} else if (percentage >= 80) {
+    System.out.println("Grade: A");
+} else if (percentage >= 70) {
+    System.out.println("Grade: B");
+} else if (percentage >= 60) {
+    System.out.println("Grade: C");
+} else {
+    System.out.println("Grade: D");
+}
         sc.close();
     }
 }
